@@ -11,5 +11,6 @@ dist/
 # Logs / editor / OS cruft
 *.log
 .vscode/
+.claude/
 .DS_Store
 Thumbs.db
