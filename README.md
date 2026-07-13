@@ -10,6 +10,8 @@ routing, debounced search, and responsive CSS.
 
 ![Made with React](https://img.shields.io/badge/React-18-61dafb) ![Vite](https://img.shields.io/badge/Vite-6-646cff)
 
+![ReelBox home page — a grid of popular movies with a search bar](src/img/webpage.webp)
+
 ## Features
 
 - **Popular movies** grid on load
