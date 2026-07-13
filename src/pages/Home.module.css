@@ -1,0 +1,20 @@
+.hero {
+  text-align: center;
+  padding: 48px 0 32px;
+}
+
+.heading {
+  font-size: clamp(1.8rem, 5vw, 2.8rem);
+  font-weight: 800;
+  margin-bottom: 24px;
+}
+
+.accent {
+  color: var(--accent);
+}
+
+.sectionTitle {
+  font-size: 1.3rem;
+  font-weight: 700;
+  margin: 12px 0 4px;
+}

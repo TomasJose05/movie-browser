@@ -1,0 +1,15 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+
+# Environment secrets (your TMDB key lives here)
+.env
+.env.local
+
+# Logs / editor / OS cruft
+*.log
+.vscode/
+.DS_Store
+Thumbs.db
